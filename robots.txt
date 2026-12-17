@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lakseve.github.io/lakseve-website/sitemap.xml
